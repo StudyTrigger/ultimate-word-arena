@@ -87,21 +87,10 @@ This project allows players to:
 
 # 📸 Application Preview
 
-## 🏠 Main Dashboard
+## 🏠 Gameplay Screen
 
-<img width="1354" height="626" alt="Ultimate Word Arena Dashboard" src="YOUR_SCREENSHOT_LINK" />
+<img width="1353" height="708" alt="image" src="https://github.com/user-attachments/assets/ca618d66-970c-4864-8939-a965fd205be7" />
 
----
-
-## 🎮 Gameplay Screen
-
-<img width="1354" height="626" alt="Ultimate Word Arena Gameplay" src="YOUR_SCREENSHOT_LINK" />
-
----
-
-## 📊 Live Scoreboard
-
-<img width="1354" height="626" alt="Ultimate Word Arena Scoreboard" src="YOUR_SCREENSHOT_LINK" />
 
 ---
 
